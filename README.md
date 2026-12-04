@@ -417,7 +417,9 @@ document_summarizer
     |
     └── api_logs
 ```
-
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
 ---
 
 ## 12. Postman Testing
@@ -534,9 +536,8 @@ AI tools were used for syntax lookup, debugging assistance, and understanding im
 
 **ChatGPT Conversation Links:**
 
-- Project architecture and MongoDB connection strategy: [ADD PUBLIC CHAT LINK]
-- Hugging Face streaming error debugging: [ADD PUBLIC CHAT LINK]
-- API testing and submission guidance: [ADD PUBLIC CHAT LINK]
+- Project architecture and MongoDB connection strategy: https://chatgpt.com/share/6b1282b2-3a9c-83e8-b6f6-2870f3eb17f6
+- git error fixes : https://chatgpt.com/share/6b1282df-6718-83ee-9deb-ec82aecba88b
 
 All links should be publicly accessible.
 
