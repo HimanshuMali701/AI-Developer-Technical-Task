@@ -436,7 +436,6 @@ http://127.0.0.1:8000/api/v1/summarize/stream
 
 Body → raw → JSON.
 
-![Text Streaming Response](screenshots/text_streaming.png)
 
 ### Test 2: TXT File Streaming
 
@@ -454,7 +453,6 @@ Body → form-data.
 | max_length | Text |
 | min_length | Text |
 
-![TXT Streaming Response](screenshots/txt_streaming.png)
 
 ### Test 3: PDF File Streaming
 
@@ -472,7 +470,6 @@ Body → form-data.
 | max_length | Text |
 | min_length | Text |
 
-![PDF Streaming Response](screenshots/pdf_streaming.png)
 
 ### Test 4: Validation Error
 
@@ -490,7 +487,7 @@ This verifies that short or invalid document inputs are rejected.
 
 The following screenshot demonstrates completed summarization requests stored in MongoDB.
 
-![MongoDB Logs](screenshots/mongodb_logs.png)
+![alt text](image-3.png)
 
 ### Postman Collection
 
