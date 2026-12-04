@@ -53,7 +53,6 @@ The application also stores completed summarization requests in MongoDB for logg
 | PyMongo | MongoDB connectivity |
 | Uvicorn | ASGI server |
 | PyPDF2 / pypdf | PDF text extraction |
-| Postman | API testing |
 
 ---
 
@@ -66,35 +65,25 @@ streaming-document-summarizer/
 │   ├── __init__.py
 │   ├── main.py
 │   │
-│   ├── config/
+│   ├── database/
 │   │   ├── __init__.py
-│   │   └── database.py
+│   │   └── mongodb.py
 │   │
 │   ├── routes/
 │   │   ├── __init__.py
-│   │   └── summarize.py
+│   │   └── summarise.py
 │   │
 │   ├── services/
 │   │   ├── __init__.py
-│   │   ├── summarizer.py
-│   │   └── file_parser.py
+│   │   ├── file_service.py
+│       └── model_service.py
 │   │
-│   ├── models/
-│   │   ├── __init__.py
-│   │   └── schemas.py
-│   │
-│   └── utils/
-│       └── __init__.py
+│   ├── schemas/
+│       ├── __init__.py
+│       └── request.py
 │
-├── screenshots/
-│   ├── text_streaming.png
-│   ├── txt_streaming.png
-│   ├── pdf_streaming.png
-│   └── mongodb_logs.png
 │
-├── postman_collection.json
 ├── requirements.txt
-├── .env.example
 ├── .gitignore
 └── README.md
 ```
@@ -106,22 +95,16 @@ streaming-document-summarizer/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/hari-logicgo/AI-Developer-Technical-Task.git
+git clone https://github.com/HimanshuMali701/AI-Developer-Technical-Task.git
 ```
 
 ### Step 2: Navigate to the Project Directory
 
 ```bash
 cd AI-Developer-Technical-Task
-```
+````
 
-### Step 3: Switch to Your Submission Branch
-
-```bash
-git checkout Rishika-Modi
-```
-
-### Step 4: Create a Virtual Environment
+### Step 3: Create a Virtual Environment
 
 ```bash
 python -m venv venv
@@ -141,7 +124,7 @@ venv\Scripts\activate
 source venv/bin/activate
 ```
 
-### Step 5: Install Dependencies
+### Step 4: Install Dependencies
 
 ```bash
 pip install -r requirements.txt
